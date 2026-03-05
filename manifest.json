@@ -1,0 +1,8 @@
+{
+  "name": "Linternas 8M",
+  "short_name": "Linternas8M",
+  "start_url": "./8M_blanco.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}
