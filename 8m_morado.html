@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Linterna Morada</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #800080; /* morado */
+    transition: background-color 0.5s;
+  }
+
+  @keyframes parpadeo {
+    0%   { background-color: #800080; }
+    50%  { background-color: #9b30ff; }
+    100% { background-color: #800080; }
+  }
+
+  body {
+    animation: parpadeo 1s infinite;
+  }
+</style>
+</head>
+<body>
+</body>
+</html>

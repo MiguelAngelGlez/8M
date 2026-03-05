@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Linterna Blanca Brillante</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #ffffff; /* blanco brillante */
+    transition: background-color 0.5s;
+  }
+
+  @keyframes parpadeo {
+    0%   { background-color: #ffffff; }
+    50%  { background-color: #f7f7f7; }
+    100% { background-color: #ffffff; }
+  }
+
+  body {
+    animation: parpadeo 1s infinite;
+  }
+</style>
+</head>
+<body>
+</body>
+</html>
